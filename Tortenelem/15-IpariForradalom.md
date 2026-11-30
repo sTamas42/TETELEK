@@ -1,37 +1,27 @@
-[Videó](https://www.youtube.com/watch?v=HgOTsK60dcA)
+# Ipari forradalom
 
-## Az ipari forradalom
+## Fogalom és kiindulás
+- Komplex gazdasági és társadalmi átalakulás: gépesítés, új energiaforrások, gyárak, közlekedési és életmódbeli változások.
+- Az első szakasz Angliában bontakozik ki a 18. század második felében, a 19. században terjed tovább.
+- Feltételek: fejlődő mezőgazdaság, felszabaduló munkaerő, tőke, bankrendszer, gyarmati piacok, kőszén.
 
-### Fogalom és kiindulás
-
-**Komplex gazdasági és társadalmi átalakulás:** gépesítés, új energiaforrások, gyárak, közlekedési és életmódbeli változások.
-
-- Az első szakasz **Angliában**, a **18. század második felében** bontakozik ki, és a 19. században terjed tovább.
-- A két forrás kissé eltérő kezdő és záró évszámokat használ; a korszakot ezért nem egyetlen merev évpárral adtam meg.
-- Feltételek: fejlődő mezőgazdaság, felszabaduló munkaerő, tőke, bankrendszer, gyarmati piacok és nyersanyagok, kőszén, vállalkozási lehetőség.
-
-### Folyamat
-
-- **Textilipar:** a fonás és szövés gépesítése; Hargreaves, Kay, Cartwright.
-- **Gőzgép:** James Watt neve; a gőzerő több iparágban és a közlekedésben is alkalmazható.
-- **Gyár:** gépekkel termelő nagyüzem; különbözik a főként kézi munkára épülő manufaktúrától.
-- **Fulton – gőzhajó, Stephenson – gőzmozdony.**
-- A vasút nagy tömegű árut szállít és új területeket kapcsol a piacba.
-- A vasútépítés növeli a **szénbányászat, kohászat, gépgyártás** keresletét.
+## Folyamat
+- **Textilipar:** a fonás és a szövés gépesítése (Hargreaves, Kay, Cartwright).
+- **Gőzgép:** James Watt nevéhez fűződik. A gőzerő több iparágban és a közlekedésben is alkalmazható.
+- **Gyár:** gépekkel termelő nagyüzem, különbözik a kézi munkára épülő manufaktúrától.
+- **Közlekedés:** Fulton gőzhajója, Stephenson gőzmozdonya. A vasút nagy tömegű árut szállít.
+- A vasútépítés növeli a szénbányászat, a kohászat és a gépgyártás keresletét.
 - Szerszámgépek, szabványosítás és cserélhető alkatrészek segítik a termelést.
 
-### Következmények
-
-- Növekvő termelés, nagyobb vállalatok és tőkeigény.
-- **Urbanizáció:** városnövekedés és városiasodás.
+## Következmények
+- Növekvő termelés, nagyobb vállalatok, nagyobb tőkeigény.
+- **Urbanizáció:** a városok gyors növekedése.
 - Népességi, társadalmi és infrastrukturális változások.
-- Az infrastruktúra a termelés és élet működését segítő rendszereket foglalja magában, például közlekedést és hitelintézeteket.
 
-### Második ipari forradalom – rövid kiegészítés
+## Második ipari forradalom (kiegészítés)
+- Kezdete: az 1870-es évek.
+- Vezető országok: USA és Németország.
+- Új ágazatok: vegyipar, elektromos ipar, autóipar.
+- Egyenlőtlen fejlődés: a később bekapcsolódók gyorsabban fejlődhetnek a korábbi vezetőknél.
 
-- A repó az **1870-es évektől** számítja.
-- Vezető országok: **USA, Németország**.
-- Új ágazatok: **vegyipar, elektromos ipar, autóipar**; a nehézipar jelentősége tovább nő.
-- **Egyenlőtlen fejlődés:** a később bekapcsolódók gyorsabban fejlődhetnek a korábbi vezetőknél.
-
-**Pótlandó:** ha a vizsgán a második ipari forradalom részletes találmányai és társadalmi következményei is kellenek, a repó rövid felsorolása ehhez kevés.
+[Videó](https://www.youtube.com/watch?v=HgOTsK60dcA)

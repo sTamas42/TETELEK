@@ -1,76 +1,36 @@
+# A kereszténység kialakulása, tanai elterjedése
+
+## Kialakulása
+- Kr. e. 63: Pompeius alatt Róma megszállja Palesztinát (Judea). A zsidók elutasítják a megszállást, a többistenhitet és a császárkultuszt.
+- Jézus (a Messiás, görögül Krisztus) Betlehemben született, Názáretben nőtt fel.
+
+## Tanításai
+- Isten szeretete, megbocsátás, embertársak szeretete.
+- Alázat, irgalmasság, a szegények védelme; a hegyi beszéd erkölcsi tanításai.
+- Nem a törvények eltörlését, hanem beteljesítését akarta.
+- A zsidó vallási vezetők és a hatóságok gyanakvása miatt Pilátus keresztre feszíttette. A hit szerint harmadnapon feltámadt, majd többször megjelent tanítványainak, végül mennybe ment.
+
+## Elterjedése
+
+### Apostolok és az ősegyház
+- Apostolok: Jézus közvetlen tanítványai. Kezdetben zsidóknak, később pogányoknak is hirdették a tanítást.
+- Keresztség: az új élet jelképe, víz általi alámerítés.
+- Úrvacsora: Jézus utolsó vacsorájára emlékezés (a kenyér a test, a bor a vér).
+
+### Pál
+- Kezdetben keresztényüldöző, később látomás hatására megtér.
+- Pogányok felé nyit, missziós utakat tesz (Kis-Ázsia, Görögország, Róma).
+- Fő tanítása: az ember hite által igazul meg, nem a törvény által.
+- Levelei a keresztények első írásos dokumentumai, az Újszövetségbe kerültek.
+
+### Üldözés
+- A római vád az államvallás megtagadása volt. A legsúlyosabb üldözések Nero, Decius és Diocletianus nevéhez fűződnek.
+- A vértanúk hitükért haltak meg, példaképek lettek.
+- Az üldözés ellenére a kereszténység a szegények körében gyorsan terjedt, és reményt nyújtott nekik.
+
+### Államvallássá válása
+- 313: Milánói ediktum. Nagy Konstantin vallásszabadságot biztosít.
+- 325: Niceai zsinat, az első egyetemes zsinat. Itt születik meg a Szentháromság-tan (egy Isten, három személy).
+- 391: Nagy Theodosius a kereszténységet államvallássá teszi, a pogány kultuszokat betiltja.
+
 [Videó](https://www.youtube.com/watch?v=gd41lMNab6A)
-
-A kereszténység kialakulása, tanai, elterjedése
-
-KIALAKULÁSA
-
-Kr.e. 63-ban Róma megszállja Jeruzsálemet, Palesztínát(korábban Judea) (Pompeius alatt)
-Vazalus királyok, majd Római helytartók kormányozták
-Feszültséget szűlt a zsidók között, mert elutasították a rómaiak többistenhitét,
-a megszállást és a császárkultuszt.
-
-Jézus(Messiás(Krisztus Görög megfelelője)):
-Betlehemben született, Názáretben nőtt fel
-
-TANÍTÁSAI 
-
--Isten szeretete és megbocsátás
--Embertársak szeretete
--Alázat, irgalmasság, szegények védelme
--Hegyi beszéd - erkölcsi tanítások
--nem eltörölni akarta a törvényeket, hanem beteljesíteni
-
-Ellenséges Zsidó vallási vezetők és a hatóságok gyanút vettek arra, 
-hogy Jézus tanítása felkelést szülhet.
-
-Poncius Pilátus parancsára keresztre van feszítve.
-
-Feltámadása elméletben: harmadnapra feltámadt, majd több alkalommal
-megjelent tanítványainak, majd mennybe bent
-
-ELTERJEDÉSE
-
-APOSTOLOK ÉS AZ ŐSEGYHÁZ
-
-Apostolok = Jézus közvetlen tanítványai
-Tanításaikat kezdetben zsidók, majd késöbb pogányokhoz is terjeszkedtek (Pál)
-
-Keresztelés: 
--Új életetet jelképez
--Víz általi alámerítés
-
-Úrvacsora: 
--Jézus utolsó vacsorájára emlékezik
-Kenyér = test
-bor = vér
-spirituális kapcsolatba kerülnek Jézussal
-
-A PÁLI FORDULAT
-Kezdetben keresztényüldöző, majd megtér látomás hatására
-Pogányok felé nyitott, nem csak zsidók lehetnek keresztényel
-Missziós utakat tett pogányok megtérítésére (Kis-ázsia, görögország, Róma)
-Fó tanítása: Ember hite által igazul meg, nem törvény által
-Pál levelei a keresztény első írásos dokumentai (Újszövetségbe bekerült)
-Az Ószövetség zsidó biblia
-
-KERESZTÉNYÜLDÖZÉS
-Római vád: az államvallás megtagadása (Úrvacsora miatt kannibáloknak is hitték)
-Legsúlyosabb üldözések: Nero, Decius, Diocletianus
-Vértanúk: akik hitükért halnak meg, példaképek
-Üldözés ellenére: kereszténység gyorsan terjed a szegények körébe
-nekik reményt és vigaszt nyújtott
-
-KERESZTÉNY ÁLLAMVALLÁSÁ VÁLLÁSA
-313 -> Milánói ediktum
--Nagy Konstantin császár vallásszabadságot biztosít
--Kereszténye hivataéosan is gyakorolhatják hitüket
-
-325 -> Niceai zsinat:
--Első egyetemes zsinat (egész világra kiterjedő, 
-minden keresztényt érintő és kötelező)
-Zsinat (keresztény egyházi tanácskozás)
--Szentháromság-tan: Atya, fiú, Szentlélek (Egy isten, három személy)
-
-391 - Nagy Theodosius:
--Kereszténység = államvallás
--Pogány kultuszok betiltása

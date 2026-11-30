@@ -1,38 +1,35 @@
+# IV. Béla
+
+## Fogalmak
+- Főnemes (báró): a legnagyobb földbirtokos nemesek.
+- Várjobbágy: királyi vár földjén élő, katonai szolgálattal tartozó szabad ember.
+- Köznemes (szerviens): a király szolgálatában álló, kisebb birtokú katonáskodó.
+
+## Uralkodása eleje (1235–1241)
+- Visszaveszi az eladományozott birtokokat, ezért a főurak ellene fordulnak.
+- Befogadja a kunokat (vezetőjük Kötöny) katonai erejükért és azért, mert keresztény hitre térnek. A lakosság utálja őket, Kötönyt Pesten meggyilkolják, a kunok fosztogatva elhagyják az országot.
+
+## A tatárjárás (1241–1242)
+- 1241: a tatárok a Vereckei-hágónál törnek be, és áttörik a nádor seregét.
+- Muhi csata: a magyar sereg a szekérvárba szorul, a tatárok szinte megsemmisítik.
+- Béla Dalmáciába menekül. Több kővárat nem tudnak bevenni.
+- 1242: a tatárok kivonulnak, mert a nagykán meghalt.
+- Pusztítás: a lakosság kb. 15–20%-a elpusztul.
+- A vereség okai: rossz hadvezetés, a király és a főurak viszálya, kevés kővár, gyenge királyi hadszervezet.
+
+## Újjáépítés ("második honalapító")
+- **Bandériumok:** a király földet ad, cserébe katonaállítást vár. Így alakulnak ki a bárók magánhadseregei.
+- **Várépítés:** a birtokosoknak kővárat kell építeniük.
+- **Betelepítés:** visszahívja a kunokat az Alföldre, és hospeseket (szászokat, németeket) telepít be.
+- **Hadsereg:** nehézlovasság, mellette kun, jász és besenyő könnyűlovasság.
+- **Nemesítés:** sok várjobbágy és szerviens nemes lesz. 1267-ben megerősíti a köznemesek jogait.
+- Szent Margit, Béla lánya: a tatárjárás alatt Istennek ajánlja magát, apáca lesz.
+
+## Következmények
+- A bárók mellé a kisnemesek (familiárisok) szolgálatba állnak, ellátásért cserébe.
+- A királyi vármegye megszűnik, helyét a nemesi vármegye veszi át. Élén a király által kinevezett főispán áll, az ügyeket választott szolgabírák intézik.
+- A munkaerőhiány miatt a jobbágyok helyzete egységesedik.
+
+*Kulcsfogalmak: tatárjárás, kunok, hospesek, bandérium, báró, familiáris, szerviens, várjobbágy, nemesi vármegye, főispán, szolgabíró, szekérvár*
+
 [Videó](https://www.youtube.com/watch?v=Wb6_zI0l9B0)
-
-IV. Béla uralkodása, a tatárjárás és az ország újjáépítése (1235–1270)
-
-főnemes/bárók/főúr: legnagyobb földbirtokos nemesek (Ugyam azt jelenti, mint a főnemes vagy főúr!)
-várjobbágy: királyi vár földjén élő, katonai szolgálattal tartozó szabad emberek
-köznemes/szerviáns: király szolgálatában álló, kisebb birtokú katonáskodó
-
-1. Uralkodása elején (1235–1241)
-IV. Béla visszavette az eladományozott birtokokat, ezért a főurak (főnemesek, bárók) ellene fordultak.
-Befogadta a tatárok elől menekülő kunokat (vezetőjük Kötöny), a katonai erejükért és a keresztény hitre térésükért. A lakosság hamar megutálta őket Kunok nomád életmodja miatt.
-Kötönyt Pesten meggyilkolták (Pánikba esett tömeg azt hitte, a Kunok a tatárokkal vannak), Kunok fosztogatva elhagyták az országot.
-
-2. A tatárjárás (1241–1242)
-1241: a tatárok (mongolok) a Vereckei-hágónál törtek be, és áttörték a nádor seregét.
-1241: muhi csata (Sajó): a magyar sereg a szekérvárba szorult, a tatárok szinte megsemmisítették.
-Béla Dalmáciába menekült.
-Több kővárat (pl. Pannonhalma, Székesfehérvár) nem tudtak bevenni.
-1242: a tatárok kivonultak (a nagykán halála miatt).
-Következmény: nagy pusztulás, a lakosság kb. 15–20%-a meghalt.
-A vereség okai: rossz hadvezetés, a király és a főurak viszálya, kevés kővár, gyenge királyi hadszervezet.
-
-3. Az újjáépítés (a „második honalapító”)
-Bandériumok: földet adott, de katonaállításhoz kötötte, így kialakultak a bárók magánhadseregei.
-Várépítés: a birtokosoknak kővárat kellett építeniük.
-Betelepítés: visszahívta a kunokat (Alföld), és hospeseket (pl. szászokat, németeket) telepített be.
-Hadsereg: több nehézlovas, mellettük kun, jász és besenyő könnyűlovasok.
-Nemesítés: sok várjobbágy és szerviens nemes lett, a királyi várszervezet felbomlott.
-1267: megerősítette a szerviensek (köznemesek) jogait.
-Szent Margit: Béla lánya, a tatárjárás alatt Istennek ajánlotta, apáca lett.
-
-4. Következmények
-Bárók és familiaritás: hatalmas birtokú bárók, a kisnemesek (familiárisok) szolgálatot vállaltak náluk, ellátásért cserébe.
-Nemesi vármegye: a királyi vármegye megszűnt. Élén a király által kinevezett főispán állt, az ügyeket a választott szolgabírák intézték.
-Jobbágyság: a munkaerőhiány miatt a jobbágyok helyzete egységesedett.
-
-kulcsfogalmak: tatárjárás, tatárok (mongolok), kunok, szászok, hospesek, bandérium, báró, 
-familiaritás, familiáris, szerviens, várjobbágy, királyi vármegye, nemesi vármegye, főispán, szolgabíró, szekérvár

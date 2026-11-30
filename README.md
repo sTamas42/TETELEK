@@ -38,7 +38,7 @@
 5.  A középkori város és lakói, városok kiváltságai, céhek, kereskedelem [-->](./Tortenelem/5-AKozepkoriVarosEsLakoiVárosokKivaltsagaiCehekKereskedelem.md)
 6.  Géza és Szent István államszervező tevékenysége, földbirtokrendszer, vármegyék szervezése [-->](./Tortenelem/6-GezaEsSzentIstvanAllamszervezoTevekenysegefoldbirtokrendszerVarmegyekSzervezese.md)
 7.  IV. Béla (full) [-->](./Tortenelem/7-IVBela.md)
-8.  Károly Róbert (full) [-->](./Tortenelem/8.%20Az%20Aranybulla%20legfontosabb%20elemei.md)
+8.  Károly Róbert (full) [-->](./Tortenelem/8-KarolyRobert.md)
 9.  Hunyadi Mátyás, központosított királyi hatalom kiépítése, jövedelmek és kiadások, külpolitika [-->](./Tortenelem/9-HunyadiMatyasKozpontositottKiralyiHatalomKiepiteseJovedelmekEsKiadasokKulpolitika.md)
 10. Portugál és Spanyol felfedezések, következmények, korai kapitalizmus, európai munkamegosztás [-->](./Tortenelem/10-PortugalEsSpanyolFelfedezesekKovetkezmenyekKoraiKapitalizmusEuropaiMunkamegosztas.md)
 11. Reformáció a protestantizmus elterjedése europában [-->](./Tortenelem/11-ReformacioEsProtestantizmusElterjedeseEuropaban.md)
@@ -47,3 +47,5 @@
 14. Mária Terézia [-->](./Tortenelem/14-MariaTerezia.md)
 15. Ipari forradalom [-->](./Tortenelem/15-IpariForradalom.md)
 16. Reformkor Magyarországon, Széchenyi és Kossuth programja [-->](./Tortenelem/16-ReformkorMagyarorszagonSzechenyiEsKossuthProgramja.md)
+
+*Fogalomtár* [-->](./Tortenelem/Fogalomtar.md)

@@ -1,54 +1,30 @@
+# A középkori város és lakói, városok kiváltságai, céhek, kereskedelem
+
+## Városok újjászületése
+- A 11. századtól újra városiasodás indul: mezőgazdasági fellendülés, népességnövekedés, folyóátkelők és kikötők.
+- A kereskedők vásárai vonzzák a kézműveseket.
+
+## A középkori város
+- A kommunamozgalom a város önállósodásáért folytatott harc volt.
+- Falakkal körülvett település.
+- Polgárság: a földesúri joghatóság alól mentes társadalmi csoport. Társadalma patríciusokra és plebejusokra oszlik.
+- Vezetője a polgármester. A bírót és a plébánost is a város választotta.
+
+## Kiváltságok
+- **Polgári:** a jobbágy "egy év és egy nap" városban töltött idő után szabad lesz. A város saját tisztségviselőket választhat.
+- **Kollektív:** évi egy összegben adózás, fal építése, szabad bíróválasztás, vásártartás, választott követek az országgyűlésen.
+- **Árumegállító jog:** az idegen kereskedőknek helyben, helyi áron kellett eladniuk az áruikat, és vámot kellett fizetniük.
+
+## Céhek
+- Az azonos mesterséget űzők érdekvédelmi szervezetei. Céljuk a verseny elkerülése és a tagok megélhetésének biztosítása.
+- Mesterré válás lépcsői: inas, legény, mester.
+- A céhen kívüli iparos neve: kontár.
+
+## Kereskedelem
+- **Levantei kereskedelmi útvonal:** keletről nyugatra vezet, a Mediterránon, központja Észak-Itália.
+- **Hanza:** az Északi- és a Balti-tengeri városok szövetsége.
+- A két útvonalat a champagne-i vásárok kötik össze.
+
+*Kulcsfogalmak: kiváltság, polgár, céh, kontár, patrícius, plebejus, inas, legény, mester, árumegállító jog, levantei kereskedelem, Hanza*
+
 [Videó](https://www.youtube.com/watch?v=JF3y6HaWiP8)
-
-Középkori város és lakói, kiváltságok, céhek, helyi és távolsági kereskedelem
-
-Városok újjászületése
-11. századtól ujraindult a váriasodás,
-- mezőgazdasági fellendülés
-- népességnövekedés
-- folyóátkelések, kikötők
-- kereskedők vásárokat tartottak, ami odavonzotta a kézműveseket
-
-A középkori város
-- Önállósodási harc = kommunamozgalom.
-- fal vette körül
-- Polgárság = a városokban élő, földesúri joghatóság alól mentes társadalmi csoport.
-- Városi társadalom = patríciusok és plebejusok.
-- Várost vezető tisztségviselő = polgármester.
- 
-
-A város kiváltságai
-polgári:
-polgárság és jogai
-- saját vezetőket válaszhattak (bíró, polgármester, plébános)
-- városban "egy év és egy nap" eltöltése után szabaddá vált, és nem volt földhöz kötve a polgár
-
-Kollektív kiváltságok:
-- Évente egy összegben adózott a város a királynak.
-- Fallal vehette körbe magát.
-- Szabad bíróválasztás.
-- Vásártartás.
-- Árumegállító jog. (Idegen kereskedőknek kötelező volt helyben eladni az áruit, helyi árakon. Vámot fizetni)
-- Választott követek a rendi országgyűlésben.
-
-A céhek (kézműves szervezetek)
-- nem volt munkamegosztás, a mester végezte a fő munkát (legények, inasok segítettek)
-- Céhszabályzat → célja a verseny elkerülése és a céhtagok megélhetésének biztosítása.
-- Céhen kívüli iparosok = kontárok.
-Kiegészítés: A céhek az azonos mesterséget űző iparosok érdekvédelmi szervezetei voltak.
- A mesterré válás lépcsői: inas → legény → mester.
-
-Távolsági kereskedelem
-Levantei kereskedelmi útvonal:
-- Keletről nyugatra vezetett.
-- Mediterrán térség, Észak-Itália központtal.
-
-Hanza-kereskedelem:
-- Északi- és Balti-tenger.
-- London → Dánia → Oroszország.
-- Szárazföldi összeköttetés volt a két kereskedelmi útvonal között.
-
-Kapcsolat: Champagne tartományban
-
-kulcsfogalmak: kiváltság, polgár, céh, szabad királyi város, mezőváros, bányaváros, önkormányzat, árumegállító jog, 
-egy összegben adózás, vásár, hetipiac, patrícius, plebejus, inas, legény, mester, kontár, levantei kereskedelem, Hanza

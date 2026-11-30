@@ -1,36 +1,30 @@
-[Videó](https://www.youtube.com/watch?v=e2279IYq84c)
+# Reformáció a protestantizmus elterjedése Európában
 
-Reformáció és a protestantizmus elterjedése Európában
+## Európai kezdetek
+- **16. század:** az egyház megújítására irányuló mozgalom, protestáns felekezetek alakulnak.
+- 1517: Luther Márton 95 tétele, fellépés az egyházi visszaélések és a búcsúcédulák árusítása ellen.
+- Fő elvek: hit általi megigazulás, a Szentírás elsődlegessége.
+- Kálvin (Genf): a predesztináció tana és a presbiteriánus egyházszervezet.
 
-### Európai kezdetek
-
-- **16. század:** az egyház megújítására irányuló mozgalom, protestáns felekezetek kialakulása.
-- **Luther Márton, 1517, 95 tétel**; fellépés az egyházi visszaélések és a búcsúcédulák árusítása ellen.
-- Fő elvek a repóban: **hit általi megigazulás, a Szentírás elsődlegessége**.
-
-### Magyarországi terjedés
-
+## Magyarországi terjedés
 - A török háborúk meggyengítik a katolikus intézményrendszert.
 - **Evangélikus hit:** először főként a német polgárság és a szászok körében terjed.
-- **Református hit:** jelentős magyar követőtábor; központ **Debrecen**.
-- Az **anyanyelvű igehirdetés**, az egyszerűbb intézményi működés és az önállóbb egyházközségek segítik a terjedést.
-- **Unitáriusok:** Erdélyben erősödnek meg; elvetik a Szentháromság tanát.
-- A román és szerb lakosság körében megmarad az ortodox vallás.
+- **Református hit:** jelentős magyar követőtábor, központja Debrecen.
+- Az anyanyelvű igehirdetés, az egyszerűbb egyházszervezet és az önálló egyházközségek segítik a terjedést.
+- **Unitáriusok:** Erdélyben erősödnek, elvetik a Szentháromság tanát.
+- A román és a szerb lakosság körében megmarad az ortodox vallás.
 
-### Kulturális hatások
+## Kulturális hatások
+- **1590, Vizsoly:** Károli Gáspár teljes magyar bibliafordítása.
+- Iskolák és nyomdák alapítása, hitviták, anyanyelvű művelődés.
+- Református kollégiumok: Debrecen, Sárospatak, Gyulafehérvár, Kolozsvár.
 
-- **1590, Vizsoly: Károli Gáspár teljes magyar bibliafordítása.**
-- Iskolák és nyomdák alapítása; hitviták és anyanyelvű művelődés.
-- Református kollégiumok: **Debrecen, Sárospatak, Gyulafehérvár, Kolozsvár**.
-- A könyv és az írásbeliség szélesebb társadalmi körökhöz jut el.
-
-### Katolikus megújulás
-
+## Katolikus megújulás (ellenreformáció)
 - A Habsburgok támogatják az ellenreformációt.
-- **Pázmány Péter** prédikációkkal, írásokkal, iskolákkal segíti a katolikus megújulást.
-- **1635: nagyszombati egyetem** alapítása.
-- A felekezeti különbségek mellett közös keresztény alapok is vannak: Biblia, Jézus megváltói szerepe, erkölcsi tanítás.
+- **Pázmány Péter** prédikációkkal, írásokkal és iskolákkal segíti a katolikus megújulást.
+- **1635:** a nagyszombati egyetem alapítása.
+- A felekezetek közös alapja: a Biblia, Jézus megváltó szerepe, az erkölcsi tanítás.
 
-**Pótlandó:** Kálvin tanainak és a protestantizmus teljes európai elterjedésének részletes összehasonlítása; a meglévő anyag főként Magyarországra összpontosít.
+*Kulcsfogalmak: ellenreformáció, hit általi megigazulás, Szentírás, református, evangélikus, unitárius, kollégium*
 
-Forrás: `Töri/NagyFöldrajziFelfedezések.yml`, reformáció; `Történelem_orsz3részreszakadása_reformációmagyarországon_várháborúk (1)-1.pdf`, 9–11. oldal.
+[Videó](https://www.youtube.com/watch?v=e2279IYq84c)
