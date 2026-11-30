@@ -1,7 +1,9 @@
 # Az uradalom, földbirtokosok és jobbágyok kötelessegei és jogai
 
 ## Korszakolás és feudalizmus
-- Kora középkor: 476–1000. Virágzó középkor: 1000–1300. Érett középkor: 1300–1500.
+* Kora középkor: 476–1000.
+* Virágzó középkor: 1000–1300.
+* Érett középkor: 1300–1500.
 - Feudalizmus: a földbirtokon alapuló gazdasági és politikai berendezkedés.
 - A városok hanyatlanak, a vidék felértékelődik. A nagybirtokosok védelmet nyújtanak, a jobbágyok cserébe szolgáltatnak.
 
