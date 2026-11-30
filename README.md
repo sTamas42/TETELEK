@@ -17,18 +17,18 @@
 *Segédanyag* [-->](./Irodalom/Segedanyag/Segedanyag.md)
 
 # Nyelvtan:
-1.  A kommunikáció  
-2.  A tömegkommunikáció  
-3.  A nyelv, mint jelrendszer  
-4.  Hangok, hangtörvények  
-5.  Szóelemek  
-6.  Nyelvújítás és szóalkotási módok 
-7.  Szófajok  
-8.  A szöveg szerkezete, típusai  
-9.  A szövegalkotás alapelvei  
-10. Stílusrétegek   
-11. Az egyszerű mondat  
-12. Az ember és a nyelv 
+1.  A kommunikáció [-->](./Nyelvtan/Kommunikacio.png)
+2.  A tömegkommunikáció [-->](./Nyelvtan/Tomegkommunikacio.png)
+3.  A nyelv, mint jelrendszer [-->](./Nyelvtan/NyelvMintNyelvrendszer.png) 
+4.  Hangok, hangtörvények [-->](./Nyelvtan/HangokEsHangtorvenyek.png)
+5.  Szóelemek [-->](./Nyelvtan/Szoelemek.png)
+6.  Nyelvújítás és szóalkotási módok [-->](./Nyelvtan/NyelvujitasEsSzoalkotasiModok.png)
+7.  Szófajok [-->](./Nyelvtan/Szofajok.png)
+8.  A szöveg szerkezete, típusai [-->](./Nyelvtan/SzovegSzerkezeteTipusai.png)
+9.  A szövegalkotás alapelvei [-->](./Nyelvtan/SzovegalkotasAlapelvei.png)
+10. Stílusrétegek [-->](./Nyelvtan/Stilusretegek.png)
+11. Az egyszerű mondat [-->](./Nyelvtan/EgyszeruMondat.png)  
+12. Az ember és a nyelv [-->](./Nyelvtan/EmberEsNyelv.png)
 
 # Történelem: 
 1.  Az Athéni demokrácia [-->](./Tortenelem/1-AzAtheniDemokracia.md)
